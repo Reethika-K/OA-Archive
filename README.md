@@ -4,14 +4,22 @@ A MERN-based platform where students can upload and browse company-specific Onli
 
 <h3>Features</h3>
 - Upload OA Questions
+<br>
 - Filter by Company and Year
+<br>
 - Bootstrap UI
+<br>
 - MongoDB Database
+<br>
 - React Frontend
 
 <h3>Tech Stack</h3>
 - React
+<br>
 - Node.js
+<br>
 - Express.js
+<br>
 - MongoDB
+<br>
 - Bootstrap
